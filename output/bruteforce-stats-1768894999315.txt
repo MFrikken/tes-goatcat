@@ -1,0 +1,5 @@
+Mode: bruteforce
+Success: 1
+FileNotFound: 11925
+ParsingError: 0
+Time(ms): 300012
